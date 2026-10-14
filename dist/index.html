@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8ef">
+    <meta name="description" content="谁才是猪猪？轻轻一点，开启今日份的可爱抽名时刻。">
+    <title>谁才是猪猪</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E🐷%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="猪猪俱乐部首页">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+          <span>猪猪俱乐部<small>PIGGY CLUB</small></span>
+        </a>
+        <span class="header-note"><span aria-hidden="true">✦</span> 快乐是头等大事</span>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div class="eyebrow"><span></span> 今日份可爱，即将揭晓</div>
+          <h1 id="page-title">谁才是<span class="title-highlight">猪猪<svg viewBox="0 0 230 18" aria-hidden="true"><path d="M5 11 Q112 -3 225 8 M18 16 Q120 5 212 13"/></svg></span><span class="question-mark">？</span></h1>
+          <p>在一群可爱的人里，找出今天的天选猪猪。</p>
+          <span class="intro-doodle doodle-left" aria-hidden="true">✧</span>
+          <span class="intro-doodle doodle-right" aria-hidden="true">✳</span>
+        </section>
+
+        <section class="picker" aria-label="猪猪抽名机" data-state="idle">
+          <div class="card-topline"><span><i></i> 猪猪雷达 · 已就绪</span><span class="edition">NO. 001 / HAPPY EVERY DAY</span></div>
+          <div class="picker-content">
+            <div class="pig-illustration" aria-hidden="true">
+              <span class="pig-spark spark-one">✦</span><span class="pig-spark spark-two">✧</span>
+              <span class="pig-sticker">可爱浓度 100%</span>
+              <svg class="pig-svg" viewBox="0 0 300 244" fill="none">
+                <ellipse cx="152" cy="224" rx="86" ry="10" fill="#EBA3AA" opacity=".28"/>
+                <path d="M68 107C39 84 39 42 55 36C70 30 99 54 108 72" fill="#F99AAE" stroke="#853C4E" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M65 78C57 61 57 51 61 50C68 48 81 61 86 71" fill="#EF688A"/>
+                <path d="M197 73C211 51 238 29 251 39C266 51 253 91 230 109" fill="#F99AAE" stroke="#853C4E" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M219 75C230 59 239 51 242 54C245 59 239 73 233 81" fill="#EF688A"/>
+                <path d="M58 137C58 88 96 62 150 62C205 62 243 91 243 139C243 189 205 219 151 219C95 219 58 190 58 137Z" fill="#FFB7C6" stroke="#853C4E" stroke-width="4"/>
+                <ellipse cx="88" cy="150" rx="17" ry="10" fill="#F47E9B" opacity=".7"/>
+                <ellipse cx="214" cy="150" rx="17" ry="10" fill="#F47E9B" opacity=".7"/>
+                <path class="pig-eyes" d="M103 126C105 116 113 116 115 126M188 126C190 116 198 116 200 126" stroke="#683445" stroke-width="5" stroke-linecap="round"/>
+                <path d="M140 181Q151 192 163 181" stroke="#853C4E" stroke-width="4" stroke-linecap="round"/>
+                <ellipse cx="152" cy="151" rx="35" ry="25" fill="#F788A3" stroke="#853C4E" stroke-width="3.5"/>
+                <ellipse cx="140" cy="151" rx="4" ry="7" fill="#853C4E"/><ellipse cx="164" cy="151" rx="4" ry="7" fill="#853C4E"/>
+                <path d="M125 55L119 28L140 40L153 17L164 40L186 29L178 56Z" fill="#F8CE75" stroke="#853C4E" stroke-width="3.5" stroke-linejoin="round"/>
+                <circle cx="153" cy="46" r="3" fill="#D68D36"/>
+                <path d="M84 194Q65 178 63 190Q61 201 79 207M220 195Q238 177 241 190Q243 202 225 209" fill="#FFB7C6" stroke="#853C4E" stroke-width="3.5" stroke-linecap="round"/>
+              </svg>
+              <span class="pig-caption">哼哼，谁的可爱藏不住啦？</span>
+            </div>
+            <div class="draw-area">
+              <span class="draw-label" id="draw-label">准备好成为今日主角了吗</span>
+              <div class="name-window"><span class="window-dot top-left"></span><span class="window-dot top-right"></span><span class="window-dot bottom-left"></span><span class="window-dot bottom-right"></span><span id="display-name" aria-hidden="true">会是谁呢<span class="name-question">?</span></span><span class="result-badge" aria-hidden="true">天选猪猪</span></div>
+              <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+              <button class="draw-button" id="draw-button" type="button"><span id="button-icon" aria-hidden="true">✦</span><span id="button-label">开始抽一只</span><span class="button-arrow" aria-hidden="true">→</span></button>
+              <p class="keyboard-hint" id="keyboard-hint"><kbd>空格</kbd> 也可以开始抽取 <span>·</span> 好运正在赶来</p>
+              <p class="screen-reader-only" id="announcement" aria-live="polite" aria-atomic="true">抽名机已就绪，点击开始抽取。</p>
+            </div>
+          </div>
+          <div class="card-footer"><span aria-hidden="true">♡</span> 今日任务：收获一份快乐，认领一只猪猪 <span aria-hidden="true">♡</span></div>
+          <div id="confetti" aria-hidden="true"></div>
+        </section>
+
+        <section class="candidates" aria-labelledby="candidates-heading">
+          <div class="candidates-heading"><h2 id="candidates-heading"><span aria-hidden="true">☷</span> 猪猪候选天团</h2><span id="candidate-count">12 位可爱选手已就位</span></div>
+          <ul class="candidate-list" id="candidate-list" aria-label="本轮候选名字"></ul>
+          <p class="candidate-note">每轮都有新朋友加入，一起接住这份小快乐。</p>
+        </section>
+      </main>
+      <footer class="site-footer"><span class="footer-pig" aria-hidden="true">( ᵔ (ᴥ) ᵔ )</span><p>生活偶尔需要一点无厘头的可爱</p><span class="footer-small">MADE FOR SMILES · 娱乐小游戏，开心就好</span></footer>
+    </div>
+    <noscript><div class="noscript">请启用 JavaScript 来开启猪猪抽名机。</div></noscript>
+  </body>
+</html>
