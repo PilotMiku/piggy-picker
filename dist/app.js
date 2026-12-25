@@ -68,20 +68,20 @@
     clearTimeout(confettiTimer);
     confetti.replaceChildren();
     if (reducedMotion.matches) return;
-    const colors = ['#ec8ca6', '#f0c26c', '#d0b6d3', '#99b8a4', '#f5b6a2'];
+    const colors = ['#ffd88a', '#ffe9bd', '#ff8fb0', '#f6b26b', '#d9b8ff', '#ffb3c7', '#9be3c0', '#f9e6c8'];
     const fragment = document.createDocumentFragment();
-    for (let index = 0; index < 28; index += 1) {
+    for (let index = 0; index < 44; index += 1) {
       const piece = document.createElement('i');
       piece.className = 'confetti-piece';
       piece.style.backgroundColor = colors[index % colors.length];
-      piece.style.setProperty('--x', `${(Math.random() - 0.5) * 650}px`);
-      piece.style.setProperty('--y', `${(Math.random() - 0.35) * 380}px`);
-      piece.style.setProperty('--r', `${Math.random() * 720 - 360}deg`);
-      piece.style.animationDelay = `${Math.random() * 0.12}s`;
+      piece.style.setProperty('--x', `${(Math.random() - 0.5) * 780}px`);
+      piece.style.setProperty('--y', `${(Math.random() - 0.62) * 460}px`);
+      piece.style.setProperty('--r', `${Math.random() * 900 - 450}deg`);
+      piece.style.animationDelay = `${Math.random() * 0.16}s`;
       fragment.appendChild(piece);
     }
     confetti.appendChild(fragment);
-    confettiTimer = window.setTimeout(() => confetti.replaceChildren(), 1500);
+    confettiTimer = window.setTimeout(() => confetti.replaceChildren(), 2000);
   }
 
   function finishDraw() {

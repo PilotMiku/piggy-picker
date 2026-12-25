@@ -11,7 +11,7 @@
 ## 文件
 
 - `dist/index.html`：页面内容和 SVG 猪猪插画。
-- `dist/style.css`：粉色主题、手机布局和动画。
+- `dist/style.css`：奶油底色配酒红鎏金卡片、手机布局和动画。
 - `dist/app.js`：随机姓名生成、抽取状态和固定结果逻辑。
 - `verify.mjs`：无需第三方依赖的真实 Chrome 浏览器检查脚本。
 
@@ -26,3 +26,7 @@ node verify.mjs
 脚本自动识别 macOS Chrome 和常见 Linux 安装路径；其他路径可用 `CHROME_PATH` 指定。验证会启动临时本地服务器和独立的无界面浏览器，检查标题、姓名池、多轮固定结果、提前停止、重复点击、键盘、读屏播报、减少动画、手机与桌面宽度，以及 `file://` 直接打开。
 
 运行结束会在系统临时目录保存 `piggy-mobile.png`（390 像素）和 `piggy-desktop.png`（1440 像素）截图。脚本退出时会关闭测试浏览器并清理临时用户配置。
+
+## 部署
+
+推送到 `main` 分支后，GitHub Actions（`.github/workflows/deploy.yml`）会自动把 `dist/` 发布到 GitHub Pages：<https://pilotmiku.github.io/piggy-picker/> 。也可以在 Actions 页面手动触发 `workflow_dispatch`。

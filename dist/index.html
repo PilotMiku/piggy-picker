@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fff8ef">
+    <meta name="theme-color" content="#2a0a1a">
     <meta name="description" content="谁才是猪猪？轻轻一点，开启今日份的可爱抽名时刻。">
     <title>谁才是猪猪</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E🐷%3C/text%3E%3C/svg%3E">
@@ -11,47 +11,145 @@
     <script src="./app.js" defer></script>
   </head>
   <body>
+    <div class="backdrop" aria-hidden="true">
+      <span class="orb orb-a"></span>
+      <span class="orb orb-b"></span>
+    </div>
+
+    <div class="topbar" aria-hidden="true">
+      <div class="ticker">
+        <div class="ticker-group">
+          <span>PIGGY CLUB <i>✦</i></span>
+          <span>快乐是头等大事 <i>✦</i></span>
+          <span>今日份可爱 · 即将揭晓 <i>✦</i></span>
+          <span>HAPPY EVERY DAY <i>✦</i></span>
+          <span>天选猪猪 · 非你莫属 <i>✦</i></span>
+          <span>NO. 001 <i>✦</i></span>
+          <span>LUCKY PIGGY <i>✦</i></span>
+          <span>生活需要一点无厘头的可爱 <i>✦</i></span>
+        </div>
+        <div class="ticker-group">
+          <span>PIGGY CLUB <i>✦</i></span>
+          <span>快乐是头等大事 <i>✦</i></span>
+          <span>今日份可爱 · 即将揭晓 <i>✦</i></span>
+          <span>HAPPY EVERY DAY <i>✦</i></span>
+          <span>天选猪猪 · 非你莫属 <i>✦</i></span>
+          <span>NO. 001 <i>✦</i></span>
+          <span>LUCKY PIGGY <i>✦</i></span>
+          <span>生活需要一点无厘头的可爱 <i>✦</i></span>
+        </div>
+      </div>
+    </div>
+
     <div class="page-shell">
       <header class="site-header">
         <a class="brand" href="./index.html" aria-label="猪猪俱乐部首页">
           <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
-          <span>猪猪俱乐部<small>PIGGY CLUB</small></span>
+          <span class="brand-name">猪猪俱乐部<small>PIGGY CLUB</small></span>
         </a>
         <span class="header-note"><span aria-hidden="true">✦</span> 快乐是头等大事</span>
       </header>
 
       <main>
         <section class="intro" aria-labelledby="page-title">
+          <span class="intro-ghost" aria-hidden="true">PIGGY CLUB</span>
           <div class="eyebrow"><span></span> 今日份可爱，即将揭晓</div>
-          <h1 id="page-title">谁才是<span class="title-highlight">猪猪<svg viewBox="0 0 230 18" aria-hidden="true"><path d="M5 11 Q112 -3 225 8 M18 16 Q120 5 212 13"/></svg></span><span class="question-mark">？</span></h1>
-          <p>在一群可爱的人里，找出今天的天选猪猪。</p>
+          <h1 id="page-title">谁才是<span class="title-highlight">猪猪<svg viewBox="0 0 230 18" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="ulGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9bd7c"/><stop offset=".5" stop-color="#ff8fb0"/><stop offset="1" stop-color="#e9bd7c"/></linearGradient></defs><path d="M5 11 Q112 -3 225 8 M18 16 Q120 5 212 13" stroke="url(#ulGold)"/></svg></span><span class="question-mark">？</span></h1>
+          <p class="intro-lead">在一群可爱的人里，找出今天的天选猪猪。</p>
+          <p class="intro-en" aria-hidden="true">Who's the lucky piggy?</p>
           <span class="intro-doodle doodle-left" aria-hidden="true">✧</span>
           <span class="intro-doodle doodle-right" aria-hidden="true">✳</span>
+          <svg class="seal" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="58" fill="rgba(255,252,247,.72)" stroke="rgba(206,156,112,.55)" stroke-width="1"/>
+            <circle cx="60" cy="60" r="35" fill="none" stroke="rgba(206,156,112,.5)" stroke-width="1" stroke-dasharray="1.5 4"/>
+            <g class="seal-ring">
+              <defs><path id="sealPath" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+              <text font-size="9" letter-spacing="3" fill="#a86a52" font-family="Didot, 'Songti SC', Georgia, serif"><textPath href="#sealPath" startOffset="0">PIGGY CLUB · 天选猪猪 · NO.001 · </textPath></text>
+            </g>
+            <text x="60" y="69" text-anchor="middle" font-size="26" fill="#e8557c">✦</text>
+          </svg>
         </section>
 
         <section class="picker" aria-label="猪猪抽名机" data-state="idle">
+          <span class="frame-corner tl" aria-hidden="true"></span>
+          <span class="frame-corner tr" aria-hidden="true"></span>
+          <span class="frame-corner bl" aria-hidden="true"></span>
+          <span class="frame-corner br" aria-hidden="true"></span>
           <div class="card-topline"><span><i></i> 猪猪雷达 · 已就绪</span><span class="edition">NO. 001 / HAPPY EVERY DAY</span></div>
           <div class="picker-content">
             <div class="pig-illustration" aria-hidden="true">
-              <span class="pig-spark spark-one">✦</span><span class="pig-spark spark-two">✧</span>
-              <span class="pig-sticker">可爱浓度 100%</span>
-              <svg class="pig-svg" viewBox="0 0 300 244" fill="none">
-                <ellipse cx="152" cy="224" rx="86" ry="10" fill="#EBA3AA" opacity=".28"/>
-                <path d="M68 107C39 84 39 42 55 36C70 30 99 54 108 72" fill="#F99AAE" stroke="#853C4E" stroke-width="4" stroke-linejoin="round"/>
-                <path d="M65 78C57 61 57 51 61 50C68 48 81 61 86 71" fill="#EF688A"/>
-                <path d="M197 73C211 51 238 29 251 39C266 51 253 91 230 109" fill="#F99AAE" stroke="#853C4E" stroke-width="4" stroke-linejoin="round"/>
-                <path d="M219 75C230 59 239 51 242 54C245 59 239 73 233 81" fill="#EF688A"/>
-                <path d="M58 137C58 88 96 62 150 62C205 62 243 91 243 139C243 189 205 219 151 219C95 219 58 190 58 137Z" fill="#FFB7C6" stroke="#853C4E" stroke-width="4"/>
-                <ellipse cx="88" cy="150" rx="17" ry="10" fill="#F47E9B" opacity=".7"/>
-                <ellipse cx="214" cy="150" rx="17" ry="10" fill="#F47E9B" opacity=".7"/>
-                <path class="pig-eyes" d="M103 126C105 116 113 116 115 126M188 126C190 116 198 116 200 126" stroke="#683445" stroke-width="5" stroke-linecap="round"/>
-                <path d="M140 181Q151 192 163 181" stroke="#853C4E" stroke-width="4" stroke-linecap="round"/>
-                <ellipse cx="152" cy="151" rx="35" ry="25" fill="#F788A3" stroke="#853C4E" stroke-width="3.5"/>
-                <ellipse cx="140" cy="151" rx="4" ry="7" fill="#853C4E"/><ellipse cx="164" cy="151" rx="4" ry="7" fill="#853C4E"/>
-                <path d="M125 55L119 28L140 40L153 17L164 40L186 29L178 56Z" fill="#F8CE75" stroke="#853C4E" stroke-width="3.5" stroke-linejoin="round"/>
-                <circle cx="153" cy="46" r="3" fill="#D68D36"/>
-                <path d="M84 194Q65 178 63 190Q61 201 79 207M220 195Q238 177 241 190Q243 202 225 209" fill="#FFB7C6" stroke="#853C4E" stroke-width="3.5" stroke-linecap="round"/>
-              </svg>
+              <div class="pig-stage">
+                <span class="pig-spark spark-one">✦</span><span class="pig-spark spark-two">✧</span><span class="pig-spark spark-three">✦</span>
+                <svg class="pig-svg" viewBox="0 0 320 270" fill="none">
+                  <defs>
+                    <radialGradient id="pgBody" cx="42%" cy="28%" r="82%">
+                      <stop offset="0" stop-color="#ffe3ea"/>
+                      <stop offset=".45" stop-color="#ffb4c7"/>
+                      <stop offset="1" stop-color="#ef7b9d"/>
+                    </radialGradient>
+                    <linearGradient id="pgEar" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#ffc4d3"/>
+                      <stop offset="1" stop-color="#f78daa"/>
+                    </linearGradient>
+                    <radialGradient id="pgSnout" cx="38%" cy="28%" r="85%">
+                      <stop offset="0" stop-color="#ffb6c8"/>
+                      <stop offset=".55" stop-color="#fa8aa8"/>
+                      <stop offset="1" stop-color="#ed6c91"/>
+                    </radialGradient>
+                    <radialGradient id="pgBlush" cx="50%" cy="50%" r="50%">
+                      <stop offset="0" stop-color="#ff4d80" stop-opacity=".72"/>
+                      <stop offset="1" stop-color="#ff4d80" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="pgCrown" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#fff7da"/>
+                      <stop offset=".45" stop-color="#f9d385"/>
+                      <stop offset="1" stop-color="#d8973d"/>
+                    </linearGradient>
+                    <radialGradient id="pgPearl" cx="35%" cy="30%" r="75%">
+                      <stop offset="0" stop-color="#fffdf4"/>
+                      <stop offset=".6" stop-color="#ffe4ae"/>
+                      <stop offset="1" stop-color="#e2a654"/>
+                    </radialGradient>
+                    <radialGradient id="pgShadow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0" stop-color="#12030b" stop-opacity=".5"/>
+                      <stop offset=".6" stop-color="#12030b" stop-opacity=".22"/>
+                      <stop offset="1" stop-color="#12030b" stop-opacity="0"/>
+                    </radialGradient>
+                    <radialGradient id="pgGem" cx="35%" cy="30%" r="75%">
+                      <stop offset="0" stop-color="#ffd0dc"/>
+                      <stop offset=".5" stop-color="#ff6f98"/>
+                      <stop offset="1" stop-color="#c22a5a"/>
+                    </radialGradient>
+                  </defs>
+                  <ellipse cx="163" cy="255" rx="88" ry="12" fill="url(#pgShadow)"/>
+                  <path d="M80 120C52 98 50 56 67 49C83 42 110 66 120 86" fill="url(#pgEar)" stroke="#6b2740" stroke-width="4.5" stroke-linejoin="round"/>
+                  <path d="M77 92C69 75 69 65 73 64C80 62 92 74 98 85" fill="#ee6289"/>
+                  <path d="M208 86C222 64 250 42 263 52C278 64 265 104 242 122" fill="url(#pgEar)" stroke="#6b2740" stroke-width="4.5" stroke-linejoin="round"/>
+                  <path d="M231 88C242 72 251 64 254 67C257 72 251 86 245 94" fill="#ee6289"/>
+                  <path d="M70 151C70 102 108 75 162 75C217 75 255 104 255 153C255 203 217 233 163 233C107 233 70 204 70 151Z" fill="url(#pgBody)" stroke="#6b2740" stroke-width="4.5"/>
+                  <ellipse cx="126" cy="108" rx="36" ry="15" fill="#fff" opacity=".4" transform="rotate(-24 126 108)"/>
+                  <ellipse cx="206" cy="104" rx="16" ry="7" fill="#fff" opacity=".22" transform="rotate(22 206 104)"/>
+                  <ellipse cx="102" cy="168" rx="24" ry="15" fill="url(#pgBlush)"/>
+                  <ellipse cx="226" cy="168" rx="24" ry="15" fill="url(#pgBlush)"/>
+                  <path class="pig-eyes" d="M114 142C116 131 125 131 127 142M199 142C201 131 210 131 212 142" stroke="#5a1f38" stroke-width="6" stroke-linecap="round"/>
+                  <path d="M151 197Q163 209 175 197" stroke="#6b2740" stroke-width="4.5" stroke-linecap="round"/>
+                  <ellipse cx="164" cy="167" rx="37" ry="26" fill="url(#pgSnout)" stroke="#6b2740" stroke-width="4"/>
+                  <ellipse cx="149" cy="155" rx="13" ry="5.5" fill="#fff" opacity=".42" transform="rotate(-10 149 155)"/>
+                  <ellipse cx="152" cy="168" rx="4.5" ry="8" fill="#6b2740"/>
+                  <ellipse cx="176" cy="168" rx="4.5" ry="8" fill="#6b2740"/>
+                  <path d="M137 79L131 51L152 63L165 40L176 63L198 52L190 80Z" fill="url(#pgCrown)" stroke="#8a4a22" stroke-width="4" stroke-linejoin="round"/>
+                  <circle cx="131" cy="49" r="5" fill="url(#pgPearl)" stroke="#b9773a" stroke-width="2"/>
+                  <circle cx="165" cy="38" r="6" fill="url(#pgPearl)" stroke="#b9773a" stroke-width="2"/>
+                  <circle cx="198" cy="50" r="5" fill="url(#pgPearl)" stroke="#b9773a" stroke-width="2"/>
+                  <circle cx="165" cy="69" r="4.5" fill="url(#pgGem)" stroke="#fff3d0" stroke-width="1.5"/>
+                  <path d="M96 209Q77 193 75 205Q73 216 91 222" fill="url(#pgBody)" stroke="#6b2740" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M232 210Q250 192 253 205Q255 217 237 224" fill="url(#pgBody)" stroke="#6b2740" stroke-width="4" stroke-linecap="round"/>
+                  <path class="pig-sparkle ps-one" d="M46 44L50 54L60 58L50 62L46 72L42 62L32 58L42 54Z" fill="#ffe2a6"/>
+                  <path class="pig-sparkle ps-two" d="M284 84L288 92L284 100L280 92Z" fill="#ffc2d3"/>
+                  <circle class="pig-sparkle ps-three" cx="66" cy="96" r="3.5" fill="#ffe2a6"/>
+                </svg>
+                <span class="pig-sticker">可爱浓度 100%</span>
+              </div>
               <span class="pig-caption">哼哼，谁的可爱藏不住啦？</span>
             </div>
             <div class="draw-area">
@@ -68,7 +166,7 @@
         </section>
 
         <section class="candidates" aria-labelledby="candidates-heading">
-          <div class="candidates-heading"><h2 id="candidates-heading"><span aria-hidden="true">☷</span> 猪猪候选天团</h2><span id="candidate-count">12 位可爱选手已就位</span></div>
+          <div class="candidates-heading"><h2 id="candidates-heading"><span aria-hidden="true">✦</span> 猪猪候选天团</h2><span id="candidate-count">12 位可爱选手已就位</span></div>
           <ul class="candidate-list" id="candidate-list" aria-label="本轮候选名字"></ul>
           <p class="candidate-note">每轮都有新朋友加入，一起接住这份小快乐。</p>
         </section>
